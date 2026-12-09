@@ -1,4 +1,4 @@
-<b>A Millie Bobby Brown fan website</b>
+<h1><b>A Millie Bobby Brown fan website</b></h1>
 
 This is a website about Millie Bobby Brown, an actress.
 
